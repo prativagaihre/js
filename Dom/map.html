@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Dom map method</h2>
+    <ul id="todos"></ul>
+</body>
+<script>
+    let todos = [
+        {id:1,todo:"learn html"},
+        {id:2,todo:"learn css"},
+        {id:3,todo:"learn js"},
+        {id:4,todo:"learn react"},
+    ]
+    let todosElem = document.querySelector("#todos");
+    
+// apply map method and populate the ui
+                let result = todos.map((todo)=>{
+                    return `<li>${todo.todo}</li>`
+                })
+                todosElem.innerHTML = result.join("");
+            
+
+
+            let todostag=documents.querySelector("#todos");
+            let arrayElements= todos.map((todo)=>{
+            let p = document.createElement("p");
+            p.innerText = todo.task; //  <p>learn javascript</p>
+            return p;
+            })
+            //append each elemnent
+            arrayElements.forEach((elem)=>{
+                todostag.appendChild(elem);
+            })
+            
+
+
+todos.forEach((todo)=>{
+    let card= document.createElemnent("div");
+    card.classList.add("card");
+
+    card.innerHTML = `
+    <div class="thumbnail">
+        <img src="${todo.thumbnail}" alt="thumbnail">
+        </div>
+    </div class="content">
+    <div class="title">${todo.todo}</div>
+    <div class="info">${todo.channelName}.$(todo.views) views .${todo.uploadedAt}</div>
+       </div>
+    `
+})
+</script>
+</html>

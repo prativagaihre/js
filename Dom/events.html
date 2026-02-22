@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>About DOM events</h3>
+    <p id = "data"></p>
+    <button id = "btn">fill data</button>
+    
+    
+</body>
+<script>
+    let btnElement = document.querySelector("#btn");
+    btnElement.addEventListener('click',()=>{
+        //step 1 find the p tag element with dom
+        let pElement = document.querySelector("#data");
+        //step 2 n add innertext within
+        pElement.innerText = "we are learning dom events";
+    })
+</script>
+</html>
